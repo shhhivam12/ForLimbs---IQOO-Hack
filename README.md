@@ -324,6 +324,9 @@ Full list: [docs/06-research-and-evidence.md](docs/06-research-and-evidence.md).
 ## Team
 
 <!-- Add team member names, roles and links here. -->
+Team HackGod
+Tead Lead - Shivam Mahendru 
+with teammate Jatin Vats
 
 ## Licence
 
