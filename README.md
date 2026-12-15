@@ -5,15 +5,25 @@
 <h1 align="center">ForLimbs</h1>
 
 <p align="center"><b>Virtual limb therapy on a phone. AR/XR + an IoT muscle band + on-device AI.</b><br/>
-Built for the iQOO 16 · iQOO Builders Cup, India Edition · HealthTech track</p>
+Built for the iQOO 16 · iQOO Builders Cup, India Edition · Open Innovation track</p>
+
+<!--
+  EMBED THE VIDEO HERE (one-time step on github.com):
+  1. Open README.md on github.com and click the pencil icon (Edit).
+  2. Drag media/ForLimbs-video-github.mp4 (8.6 MB) from your computer onto the empty line below this comment.
+  3. Wait until GitHub replaces the "Uploading…" text with a link that starts with https://github.com/user-attachments/assets/
+  4. Commit. GitHub shows that link as a video player at the top of the README.
+-->
+
+
 
 <p align="center">
-  <a href="media/ForLimbs-video.mp4"><img src="media/hero.jpg" alt="ForLimbs concept video: he only tries, the hand opens" width="100%" /></a>
+  <a href="media/ForLimbs-video.mp4"><img src="media/teaser.gif" alt="ForLimbs: particles form a virtual hand at the end of his arm. His hand, back in view." width="100%" /></a>
 </p>
 
 <p align="center">
-  <a href="media/ForLimbs-video.mp4"><b>▶ Watch the 3-minute concept video</b></a>
-  <!-- After uploading to YouTube, replace the link above with your YouTube URL. -->
+  <a href="media/ForLimbs-video.mp4"><b>▶ Watch the full 3-minute concept video</b></a>
+  <!-- After uploading to YouTube, add: · <a href="YOUR-YOUTUBE-LINK">YouTube</a> -->
 </p>
 
 ---
@@ -272,7 +282,9 @@ ForLimbs/
 ├── brand/                      logo mark (SVG), logo card, app icon
 ├── media/
 │   ├── ForLimbs-video.mp4      concept video (2:55, 1080p)
-│   ├── hero.jpg                README banner / video poster
+│   ├── ForLimbs-video-github.mp4  720p copy under 10 MB, for embedding in the README
+│   ├── teaser.gif              autoplaying teaser at the top of the README
+│   ├── hero.jpg                banner / video poster
 │   ├── youtube-thumbnail-1280x720.jpg
 │   └── screens/                stills from the video
 ├── docs/                       detailed documentation (below)
@@ -324,9 +336,6 @@ Full list: [docs/06-research-and-evidence.md](docs/06-research-and-evidence.md).
 ## Team
 
 <!-- Add team member names, roles and links here. -->
-Team HackGod
-Tead Lead - Shivam Mahendru 
-with teammate Jatin Vats
 
 ## Licence
 
