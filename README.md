@@ -7,13 +7,8 @@
 <p align="center"><b>Virtual limb therapy on a phone. AR/XR + an IoT muscle band + on-device AI.</b><br/>
 Built for the iQOO 16 · iQOO Builders Cup, India Edition · Open Innovation track</p>
 
-<!--
-  EMBED THE VIDEO HERE (one-time step on github.com):
-  1. Open README.md on github.com and click the pencil icon (Edit).
-  2. Drag media/ForLimbs-video-github.mp4 (8.6 MB) from your computer onto the empty line below this comment.
-  3. Wait until GitHub replaces the "Uploading…" text with a link that starts with https://github.com/user-attachments/assets/
-  4. Commit. GitHub shows that link as a video player at the top of the README.
--->
+
+https://github.com/user-attachments/assets/42ded3b2-eac5-40be-ae04-79ad505113b2
 
 
 
@@ -22,7 +17,7 @@ Built for the iQOO 16 · iQOO Builders Cup, India Edition · Open Innovation tra
 </p>
 
 <p align="center">
-  <a href="media/ForLimbs-video.mp4"><b>▶ Watch the full 3-minute concept video</b></a>
+  <a href="https://youtu.be/-Jeo594MYtU?si=t5XmE9LneJwfxF_P"><b>▶ Watch the full 3-minute concept video</b></a>
   <!-- After uploading to YouTube, add: · <a href="YOUR-YOUTUBE-LINK">YouTube</a> -->
 </p>
 
