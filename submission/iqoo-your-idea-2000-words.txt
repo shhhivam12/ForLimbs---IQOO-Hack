@@ -1,0 +1,133 @@
+ForLimbs: virtual limb therapy on a phone. AR/XR, an IoT muscle band and on-device AI, built for the iQOO 16.
+
+Close your hand. Now open it. Now imagine the hand is gone, and you can still feel it: clenched, burning, unable to let go. For millions of people this is not imagination. ForLimbs is a phone-first therapy that lets them see a hand at the end of their arm again, move it by trying, and practise every day at home, with no internet and no clinic.
+
+
+THE PROBLEM
+
+57.7 million people around the world live with a limb amputation caused by an injury (Global Burden of Disease data, McDonald et al. 2021), and South and East Asia carry the largest share. In India, upper-limb loss comes from road and rail accidents, farm machinery such as chaff cutters and threshers, and high-voltage electrical injuries.
+
+Losing the hand is only the start.
+
+1. Pain in a hand that is not there. A pooled analysis of 39 studies found that about 64% of amputees feel phantom limb pain (Limakatso et al. 2020). People describe it as burning, stabbing, or a fist that will not unclench. It usually begins within the first year and can last for years. It disturbs sleep and work and is linked to depression, which affects about one in three amputees.
+
+2. Months of waiting with no training. The wait for a first prosthesis is often around six months. In that time nobody trains the person. The forearm muscles that will one day control a myoelectric (muscle-controlled) prosthetic hand go quiet, because the brain stops sending "open" and "close" commands to a hand it cannot see.
+
+3. A prosthesis that is hard to control. A myoelectric hand needs clean, separate "open" and "close" signals from the forearm. People who arrive untrained struggle, and about one in four adults stops using their upper-limb prosthesis (26% body-powered, 23% electric; Biddiss and Chau 2007). A prosthesis in a drawer helps nobody.
+
+4. Therapy that exists, but not where people live. Clinics already use mirror therapy and virtual limbs driven by muscle signals. A Lancet study (Ortiz-Catalan et al. 2016) showed amputees driving a virtual arm with their own muscle signals, with phantom pain falling by 32 to 51 percent. But these systems are clinic equipment, run by specialists, in a few cities. In India, 69% of people with a disability live in rural areas, far from any such clinic. Mirror therapy at home needs a healthy opposite hand, a mirror box and a lot of discipline, and nothing measures whether it is working.
+
+5. Nobody measures progress between visits. Therapists see patients rarely and have no data on what happened at home.
+
+
+WHO HAS IT
+
+Our main user is an upper-limb amputee who is waiting for, or learning to use, a prosthesis. Meet Ravi, an illustrative farmer who lost his right hand below the elbow to farm machinery. His nearest rehabilitation centre is far away. He feels his missing hand every night. While he waits for his prosthesis, his muscles get no practice.
+
+The same problem affects stroke survivors with a weak or paralysed hand. Recovery depends on thousands of repeated attempts to move, and most get little therapy at home. In one study across 62 Indian hospitals, only 7.6% of stroke patients received occupational therapy, the hand-function specialty.
+
+Around them are the physiotherapist or prosthetist who sets the plan but cannot see the patient every day, and the family member who helps at home. ForLimbs is built for all three. A district hospital, rehabilitation camp or prosthetics centre can also run many patients a day on one phone and one band.
+
+
+WHAT FORLIMBS DOES
+
+ForLimbs turns a phone into the therapy that today needs a clinic.
+
+Ravi straps a small ForLimbs muscle band onto his forearm. He slides his iQOO 16 into a headset and puts it on. Through the phone's camera he sees his own room and his own arm, and at the end of the arm, for the first time in months, a hand: a soft glowing virtual hand placed exactly where his real hand would be.
+
+He does not move anything. He only tries to open his hand. The band picks up the electrical signal of his forearm muscles trying to move. The phone reads that signal as the intent "open", and the virtual hand opens. He tries to close it, and it closes. Each rep is counted, a soft chime plays, and his coach speaks to him in Hindi: "Bahut badhiya, Ravi!" (well done, Ravi).
+
+When the pain flares, he just says so: "Haath mein jalan ho rahi hai" (my hand is burning). The session pauses at once and the pain is logged. Every session records his reps, his pain before and after, and how clean and separate his open and close signals are. Once a week the phone writes a short report for his therapist, which Ravi chooses whether to share.
+
+The engine drives the virtual hand in three ways:
+- Intent mode: muscle signals from the band move the hand. This works with no visible movement at all, and for people who have lost both hands, who cannot use a mirror.
+- Mirror mode: the camera tracks the healthy hand and mirrors it onto the missing or weak side. This is classic mirror therapy, done better.
+- Amplify mode: for stroke survivors, the camera tracks a weak hand's tiny movement and shows it larger, with the boost reduced week by week as strength returns.
+
+Around the engine:
+- Prosthesis readiness: the band reads the same signals a myoelectric hand uses. ForLimbs scores how distinct Ravi's open and close signals are, so he arrives at his fitting with trained muscles, and the prosthetist gets a number.
+- Voice control in Indian languages: next, repeat, rest, stop, pain. The user's hands and eyes stay on the exercise.
+- Safety rules that no AI model can override: pain means stop, sessions have time and rep limits from the therapist's plan, and the coach never gives medical advice.
+- Fully offline: everything works in airplane mode, and no data leaves the phone.
+
+
+WHAT THE PHONE DOES
+
+The iQOO 16 is not a screen in this product. It is the camera, the sensors, the voice, the AI computer and the measuring instrument.
+
+Camera
+- The 50 MP ultra-wide camera gives the passthrough view in the headset, keeping the arm and the space where the virtual hand appears in one frame at arm's length.
+- MediaPipe hand tracking finds 21 points on each visible hand every frame. On the Snapdragon 8 Elite Extreme Gen 6 AI engine this takes under a millisecond of model time (Qualcomm AI Hub benchmark).
+- A small printed marker on the band tells the camera exactly where the residual limb ends, so the virtual hand is anchored to Ravi's real arm.
+- In mirror and amplify modes, the camera tracks the healthy or weak hand directly.
+
+Sensors
+- The IoT muscle band: three surface EMG channels sampled 1,000 times a second by an ESP32-C6 controller, filtered and streamed to the phone over Bluetooth Low Energy in 20-millisecond packets. The band only listens to muscles; it never sends current into the body.
+- The 500 Hz gyroscope steadies the headset view by re-projecting the image between camera frames, which reduces discomfort. It also catches "cheating" (leaning the body instead of trying) and measures tremor for stroke users.
+- 5,000 Hz touch sampling gives a precise finger-tapping test for stroke survivors.
+- The X+Z dual-axis motor gives haptic "rep done", "rest" and "stop" signals, because the user's eyes are in the headset.
+
+Voice
+- Offline speech-to-text in Indian languages (AI4Bharat IndicConformer, which covers 22 languages) and offline voice output (AI4Bharat IndicF5).
+- A tiny per-person command spotter learns "next", "stop", "pain" and "repeat" from five recordings of the user's own voice. Those commands work even with the slurred speech common after a stroke.
+
+On-device AI, including models we fine-tune
+1. Intent model: turns the muscle signal into rest, open or close, plus a fatigue flag. General muscle-signal models are known to lose accuracy sharply on new people, so ForLimbs calibrates to each person on the phone in under a minute: a few seconds of rest, trying to open and trying to close. These are stored as personal reference patterns, with no cloud training.
+2. Fine-tuned FunctionGemma 270M, the session agent: Google's small model built for turning language into function calls (58% to 85% accuracy on Google's benchmark after fine-tuning). We fine-tune it with LoRA on a fixed list of app actions (start exercise, set mode, log pain, pause, rest, repeat, end session, flag for therapist, set plan) in Hindi, Kannada, Tamil, English and mixed Hinglish. "My hand is burning" becomes log_pain plus pause_session. Anything outside the list returns no action. Every action is checked against the session rules before it happens.
+3. Fine-tuned Gemma 4 E2B, the coach and reporter: Google's phone-sized open model, fine-tuned to speak one or two warm sentences in the user's language after each set, and to write a fixed-format weekly report for the therapist. It declines medical questions with "please ask your therapist". Fine-tuning also shortens the prompt, which makes replies faster and lighter on battery. We will also test Dhīr 2B, an open Indian-language model, and keep whichever handles our demo languages best.
+
+The fine-tuning pipeline: training examples generated from the action list and checked by hand (coaching lines reviewed by a physiotherapist), LoRA training with Unsloth or Hugging Face, merged and exported to LiteRT-LM format, then run on Android. We will report before-and-after numbers measured on the phone: correct-action rate, wrong-action rate, response time and battery per session.
+
+
+WHY IT MUST RUN ON THE PHONE, AND WHY THE iQOO 16
+
+The virtual hand has to respond to an attempt within a fraction of a second, or the illusion breaks. A cloud model cannot do that, and many users live where the network is weak. Health data should also stay on the device.
+
+That means stereo rendering, hand tracking, a muscle-signal model, speech recognition and a 2-billion-parameter language model all running together, for 20 minutes, on someone's face. This is a flagship-class load, and the iQOO 16 is built for it:
+- Snapdragon 8 Elite Extreme Gen 6: AI engine for hand tracking, GPU for the language model.
+- Up to 16 GB RAM: every model stays loaded, with no pause mid-exercise.
+- 6.85-inch 2K display at 165 Hz: a sharp, smooth stereo view through headset lenses.
+- 500 Hz gyroscope: a steady view.
+- 8,400 mAh battery and 8,500 mm² vapour chamber: long, cool sessions without the frame rate dropping.
+
+HackTracker will show exactly this: frame rate, heat, battery, memory, the phone features used, and every step the AI agent took.
+
+
+WHAT IS NEW
+
+- A muscle-driven virtual hand on a phone. Until now this has been clinic equipment.
+- Personal calibration on the device in under a minute.
+- Fine-tuned small language models that run a therapy session by voice in Indian languages, behind safety rules no model can override.
+- One engine with three ways to drive the hand (intent, mirror, amplify), so it serves people with no movement, people with no opposite hand, and people with partial movement.
+- The phone as the measuring instrument: signal clarity, reps, pain, tremor and tapping, with no extra device.
+
+
+HONEST ABOUT THE EVIDENCE
+
+Research supports this direction but has limits, and we say so. A randomised trial of 81 amputees across 9 clinics (Lendaro et al., Pain 2025) found phantom pain fell by about 65% with muscle-driven control and about 68% with watching and imagining, with no placebo group. Neither approach beat the other, so ForLimbs offers both and logs pain per person, letting the therapist see what helps that individual. A Cochrane review of 190 trials (2025) found virtual reality probably improves arm function after stroke. ForLimbs makes therapies clinics already use reachable at home. It is a practice and measurement tool used with a therapist, not a medical device, and it makes no cure claims.
+
+
+FEASIBILITY
+
+Every part is published and open: MediaPipe, LiteRT-LM, Gemma models, AI4Bharat speech models, ESP32 and open EMG boards.
+
+Five-day prototype plan:
+- Day 1: camera passthrough and hand tracking.
+- Day 2: band streaming.
+- Day 3: calibration and intent mode with the virtual hand.
+- Day 4: fine-tuned FunctionGemma voice agent and safety rules.
+- Day 5: coach, weekly report and measurements.
+
+If the band hardware is late, an off-the-shelf Bluetooth EMG armband stands in. If anything fails, mirror mode runs on the phone alone.
+
+The concept video, logo and full technical documentation are already done.
+
+
+IMPACT
+
+- For amputees: daily practice and a pain record during the months of waiting, and trained muscles plus a signal score on fitting day. That can mean fewer prosthetic arms abandoned in a drawer.
+- For stroke survivors: guided practice at home from the first week, even with no visible movement.
+- For therapists: weekly numbers from patients they cannot see every day.
+- For the health system: one phone and one band in a district hospital, rehabilitation camp or prosthetics centre can serve many people, with no data leaving the device.
+
+ForLimbs. Practice starts now.

@@ -1,0 +1,13 @@
+57.7M people live with limb loss after injury, and 64% feel pain in the hand that is gone: a clenched, burning fist that won't open. They wait months for a prosthesis with no training, their forearm muscles go quiet, and about 1 in 4 later abandon their prosthetic arm. Therapy that helps (a virtual hand moved by muscle signals) exists only as clinic equipment in big cities, while 69% of disabled Indians live in rural areas.
+
+ForLimbs turns the iQOO 16 into that therapy at home. The user wears a small IoT muscle band on the forearm and puts the phone in a headset. Through the camera they see their own arm, with a glowing virtual hand where theirs is missing. They don't move anything; they only try. The band reads the muscle signal (3 EMG channels, 1 kHz, Bluetooth LE), an on-device model turns it into intent (open/close), and the virtual hand opens. Mirror and amplify modes also serve stroke survivors with a weak hand. Each session logs reps, pain and a signal-clarity score that shows prosthesis readiness.
+
+What the phone does:
+- Camera: 50 MP ultra-wide passthrough; MediaPipe hand tracking in under 1 ms on the Snapdragon AI engine.
+- Sensors: 500 Hz gyroscope steadies the view and catches leaning; haptics signal rep done and stop.
+- Voice: offline Indian-language speech. A fine-tuned FunctionGemma 270M turns "my hand is burning" into log pain + pause.
+- On-device AI: a fine-tuned Gemma 4 E2B coaches in Hindi and writes a weekly therapist report. The intent model is calibrated to each person in under a minute. Safety rules sit outside every model.
+
+All of this runs together with no cloud and no internet, on 16 GB RAM, a 2K 165 Hz display, an 8,400 mAh battery and a vapour chamber.
+
+Impact: daily practice during the months of waiting, trained muscles on fitting day, and weekly data for therapists. One phone and one band can serve a district hospital.
